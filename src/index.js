@@ -1,6 +1,6 @@
 require("dotenv").config();
 const {
-  Client, GatewayIntentBits, EmbedBuilder, AttachmentBuilder, Events
+  Client, GatewayIntentBits, EmbedBuilder, Events
 } = require("discord.js");
 
 const required = ["DISCORD_TOKEN", "GUILD_ID", "WELCOME_CHANNEL_ID", "RULES_CHANNEL_ID", "GAMERTAG_CHANNEL_ID", "GENERAL_CHANNEL_ID"];
