@@ -1,0 +1,17 @@
+{
+  "name": "grands-smp-discord-bot",
+  "version": "1.0.0",
+  "description": "Private GRANDS SMP Discord welcome bot",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.4.7"
+  }
+}
