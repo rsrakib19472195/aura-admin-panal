@@ -1,0 +1,9 @@
+# GRANDS Teams configuration
+default-max-members: 4
+tag-max-length: 10
+team-home-warmup-seconds: 0
+top-limit: 10
+# Spawn protection is configurable and disabled until a spawn location is configured.
+spawn-protection:
+  enabled: false
+  radius: 32
