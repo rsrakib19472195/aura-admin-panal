@@ -1,0 +1,29 @@
+name: Build GRANDS Teams
+on:
+  push:
+    branches: [grands-teams-plugin]
+    paths:
+      - 'minecraft-plugin/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: minecraft-plugin
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: maven
+      - name: Build plugin
+        run: mvn -B clean package
+      - name: Upload plugin JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: GRANDS-Teams
+          path: minecraft-plugin/target/GRANDS-Teams.jar
