@@ -1,0 +1,18 @@
+name: GRANDSTeams
+version: 1.0.0
+main: com.grandssmp.teams.GRANDSTeams
+api-version: '26.4.1'
+author: DEVELOPER RS
+description: Team system for GRANDS SMP
+commands:
+  team:
+    description: GRANDS SMP team commands
+    usage: /team
+    aliases: [teams]
+permissions:
+  grandsteams.admin:
+    description: Manage all GRANDS teams
+    default: op
+  grandsteams.use:
+    description: Use team commands
+    default: true
